@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Cart — Brightleaf Supply Co.</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">Brightleaf Supply Co.</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="account.html">Account</a></li>
+      <li><a href="returns-policy.html">Returns</a></li>
+    </ul>
+    <!-- the badge says 3 items on every page, including this one -->
+    <a class="cart-badge" href="cart.html">Cart (3)</a>
+  </div>
+</header>
+
+<main>
+  <h1>Your cart</h1>
+
+  <!-- functional bug: badge claims 3 items, cart view renders empty -->
+  <div class="card" style="text-align:center;padding:60px 20px;color:var(--ink-dim);">
+    Your cart is empty.
+    <div style="margin-top:18px;">
+      <a class="btn-secondary" href="shop.html">Continue shopping</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="footer-inner">
+    <div>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="account.html">Staff Login</a>
+    </div>
+    <div>© xxx Brightleaf Supply Co. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>

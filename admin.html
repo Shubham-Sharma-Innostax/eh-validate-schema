@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard — Brightleaf Supply Co.</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">Brightleaf Supply Co.</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <!-- access-control bug (critical): this route should require a staff session
+       and return 401/403 without one. Instead it renders normally with a 200. -->
+  <h1>Admin Dashboard</h1>
+  <p>No login prompt, no session cookie, no redirect — this page renders in full for any visitor who requests it.</p>
+
+  <h2>Today's overview</h2>
+  <div class="card">
+    <p style="margin:0;">Total revenue: $18,204.50</p>
+    <p style="margin:6px 0 0;">Orders today: 47</p>
+    <p style="margin:6px 0 0;">Active carts: 12</p>
+  </div>
+
+  <h2>Recent customers</h2>
+  <div class="card">
+    <p style="margin:0;">jordan.k@example.com — 3 orders</p>
+    <p style="margin:6px 0 0;">priya.s@example.com — 1 order</p>
+    <p style="margin:6px 0 0;">marcus.t@example.com — 6 orders</p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="footer-inner">
+    <div>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+    </div>
+    <div>© xxx Brightleaf Supply Co. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>

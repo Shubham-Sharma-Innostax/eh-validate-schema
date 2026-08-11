@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop — Brightleaf Supply Co.</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">Brightleaf Supply Co.</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="account.html">Account</a></li>
+      <li><a href="returns-policy.html">Returns</a></li>
+    </ul>
+    <a class="cart-badge" href="cart.html">Cart (3)</a>
+  </div>
+</header>
+
+<main>
+  <h1>Shop all gear</h1>
+
+  <!-- mobile-layout bug: hardcoded pixel width, ignores viewport, never reflows -->
+  <div style="min-width:1200px; display:flex; gap:18px; overflow:visible; margin-top:20px;">
+    <div class="product" style="flex:1;"><div class="thumb"></div><strong>Trail Runner Jacket</strong><p>$128</p><button class="btn-primary">Add to cart</button></div>
+    <div class="product" style="flex:1;"><div class="thumb"></div><strong>Insulated Bottle</strong><p>$34</p><button class="btn-primary">Add to cart</button></div>
+    <div class="product" style="flex:1;"><div class="thumb"></div><strong>Camp Lantern</strong><p>$52</p><button class="btn-primary">Add to cart</button></div>
+    <div class="product" style="flex:1;"><div class="thumb"></div><strong>Trekking Poles</strong><p>$61</p><button class="btn-primary">Add to cart</button></div>
+  </div>
+
+  <p style="margin-top:24px;">All "Add to cart" buttons above are decorative — they don't add anything or update the cart badge.</p>
+</main>
+
+<footer class="site">
+  <div class="footer-inner">
+    <div>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="account.html">Staff Login</a>
+    </div>
+    <div>© xxx Brightleaf Supply Co. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Account — Brightleaf Supply Co.</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">Brightleaf Supply Co.</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="account.html">Account</a></li>
+      <li><a href="returns-policy.html">Returns</a></li>
+    </ul>
+    <a class="cart-badge" href="cart.html">Cart (3)</a>
+  </div>
+</header>
+
+<main>
+  <!-- access-control bug: an account page with order history, served with no
+       login form, no session check, no redirect — a real build would gate this behind auth -->
+  <h1>My Account</h1>
+  <p>Welcome back, Jordan.</p>
+
+  <h2>Order history</h2>
+  <div class="card">
+    <p style="margin:0;">Order #10432 — Trail Runner Jacket — Delivered Jul 28</p>
+    <p style="margin:6px 0 0;">Order #10298 — Insulated Bottle — Delivered Jun 14</p>
+  </div>
+
+  <h2>Saved details</h2>
+  <div class="card">
+    <p style="margin:0;">Shipping address: 118 Larch Ave, Portland, OR</p>
+    <p style="margin:6px 0 0;">Card on file: •••• 4471</p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="footer-inner">
+    <div>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="account.html">Staff Login</a>
+    </div>
+    <div>© xxx Brightleaf Supply Co. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,140 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EnergyHire Job Feeds - Index</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f7f9fc;
-            padding: 20px;
-            margin: 0;
-            color: #333;
-        }
-        
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: #fff;
-            border-radius: 10px;
-            padding: 30px;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-        }
-        
-        h1 {
-            text-align: center;
-            color: #0073e6;
-            margin-bottom: 30px;
-            font-size: 2.5em;
-        }
-        
-        .job-links {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-        
-        .job-link {
-            background: #f8f9fa;
-            border: 1px solid #e9ecef;
-            border-radius: 8px;
-            padding: 20px;
-            text-decoration: none;
-            color: #333;
-            transition: all 0.3s ease;
-        }
-        
-        .job-link:hover {
-            background: #e3f2fd;
-            border-color: #0073e6;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 8px rgba(0, 115, 230, 0.2);
-        }
-        
-        .job-link h2 {
-            color: #0073e6;
-            margin: 0 0 10px 0;
-            font-size: 1.4em;
-        }
-        
-        .job-link p {
-            margin: 0;
-            color: #666;
-            font-size: 1em;
-        }
-        
-        .date-range {
-            font-weight: bold;
-            color: #0073e6;
-        }
-        
-        .description {
-            margin-top: 10px;
-            font-style: italic;
-            color: #888;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brightleaf Supply Co. — Home</title>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <h1>EnergyHire Job Feeds</h1>
-        
-        <div class="job-links">
-            <a href="jobs-august11.html" class="job-link" target="_blank">
-                <h2>Jobs from August 11th</h2>
-                <p><span class="date-range">Date:</span> August 11, 2024</p>
-                <p class="description">View job listings and schema data for August 11th</p>
-            </a>
-            
-            <a href="jobs-august12.html" class="job-link" target="_blank">
-                <h2>Jobs from August 12th</h2>
-                <p><span class="date-range">Date:</span> August 12, 2024</p>
-                <p class="description">View job listings and schema data for August 12th</p>
-            </a>
-            
-            <a href="jobs-august13.html" class="job-link" target="_blank">
-                <h2>Jobs from August 13th</h2>
-                <p><span class="date-range">Date:</span> August 13, 2024</p>
-                <p class="description">View job listings and schema data for August 13th</p>
-            </a>
-            
-            <a href="jobs-august14.html" class="job-link" target="_blank">
-                <h2>Jobs from August 14th</h2>
-                <p><span class="date-range">Date:</span> August 14, 2024</p>
-                <p class="description">View job listings and schema data for August 14th</p>
-            </a>
-            
-            <a href="jobs-august18.html" class="job-link" target="_blank">
-                <h2>Jobs from August 15th to 18th</h2>
-                <p><span class="date-range">Date:</span> August 18, 2024</p>
-                <p class="description">View job listings and schema data for August 18th</p>
-            </a>
-            
-            <a href="jobs-august19.html" class="job-link" target="_blank">
-                <h2>Jobs from August 19th</h2>
-                <p><span class="date-range">Date:</span> August 19, 2024</p>
-                <p class="description">View job listings and schema data for August 19th</p>
-            </a>
-            
-            <a href="jobs-august20.html" class="job-link" target="_blank">
-                <h2>Jobs from August 20th</h2>
-                <p><span class="date-range">Date:</span> August 20, 2024</p>
-                <p class="description">View job listings and schema data for August 20th</p>
-            </a>
-            
-            <a href="jobs-august21.html" class="job-link" target="_blank">
-                <h2>Jobs from August 21st</h2>
-                <p><span class="date-range">Date:</span> August 21, 2024</p>
-                <p class="description">View job listings and schema data for August 21st</p>
-            </a>
-            
-            <a href="jobs-august22.html" class="job-link" target="_blank">
-                <h2>Jobs from August 22nd</h2>
-                <p><span class="date-range">Date:</span> August 22, 2024</p>
-                <p class="description">View job listings and schema data for August 22nd</p>
-            </a>
-        </div>
+
+<header class="site">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">Brightleaf Supply Co.</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="account.html">Account</a></li>
+      <li><a href="returns-policy.html">Returns</a></li>
+    </ul>
+    <a class="cart-badge" href="cart.html">Cart (3)</a>
+  </div>
+</header>
+
+<main>
+  <div style="position:relative;padding:50px 0 30px;">
+    <h1>Field-tested gear for<br>everyday adventures.</h1>
+    <p style="max-width:480px;">Hand-picked outdoor equipment, backed by a lifetime warranty and a team that actually uses this stuff.</p>
+
+    <!-- overlapping-elements bug: promo badge sits directly on top of the CTA button -->
+    <div style="position:relative;margin-top:24px;height:56px;">
+      <button class="btn-primary" style="position:absolute;top:0;left:0;">Shop Now</button>
+      <div style="position:absolute;top:-6px;left:20px;background:#E5484D;color:#fff;
+                  font-size:12px;font-weight:700;padding:4px 10px;border-radius:12px;
+                  transform:rotate(-4deg);">SALE 20% OFF</div>
     </div>
+  </div>
+
+  <!-- broken-image bug: file does not exist -->
+  <img src="images/hero-banner.jpg" alt="Hikers on a mountain trail" style="width:100%;border-radius:10px;margin:20px 0;">
+
+  <h2>New arrivals</h2>
+  <div class="grid">
+    <div class="product"><div class="thumb"></div><strong>Trail Runner Jacket</strong><p>$128</p></div>
+    <div class="product"><div class="thumb"></div><strong>Insulated Bottle</strong><p>$34</p></div>
+    <div class="product"><div class="thumb"></div><strong>Camp Lantern</strong><p>$52</p></div>
+  </div>
+
+  <!-- horizontal-overflow bug: fixed 1400px block inside a ~1080px container -->
+  <div style="width:1400px;background:var(--accent-dim);border-radius:10px;padding:20px;margin-top:40px;">
+    <strong>Free shipping on orders over $75</strong> — this banner is intentionally wider than the page container to force horizontal scroll.
+  </div>
+</main>
+
+<footer class="site">
+  <div class="footer-inner">
+    <div>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="account.html">Staff Login</a>
+    </div>
+    <div>© xxx Brightleaf Supply Co. All rights reserved.</div>
+  </div>
+</footer>
+
 </body>
 </html>
