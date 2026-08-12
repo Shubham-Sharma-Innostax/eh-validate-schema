@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart — CloudNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <img class="logo-img" src="images/logo.png" alt="CloudNest Logo">
+    <a href="index.html">Home</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="admin.html">Admin</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html">Contact</a>
+    <a href="old-docs.html">Legacy Docs</a>
+  </nav>
+
+  <main>
+    <h1>Your Cart</h1>
+
+    <!-- BUG: functional.empty_cart_with_items — "empty" message shown
+         while line items and a non-zero total are still rendered below -->
+    <p><strong>Your cart is empty.</strong></p>
+
+    <table>
+      <tr><th>Item</th><th>Qty</th><th>Price</th></tr>
+      <tr><td>CloudNest Pro — Annual</td><td>1</td><td>$228.00</td></tr>
+      <tr><td>Extra Storage (500GB)</td><td>2</td><td>$40.00</td></tr>
+      <tr><td>Priority Support Add-on</td><td>1</td><td>$60.00</td></tr>
+    </table>
+
+    <p><strong>Total: $328.00</strong></p>
+
+    <button class="cta">Checkout</button>
+  </main>
+
+  <footer>&copy; 2026 CloudNest Inc. All rights reserved.</footer>
+</body>
+</html>

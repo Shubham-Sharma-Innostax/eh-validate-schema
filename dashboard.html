@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — CloudNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <img class="logo-img" src="images/logo.png" alt="CloudNest Logo">
+    <a href="index.html">Home</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="admin.html">Admin</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html">Contact</a>
+    <a href="old-docs.html">Legacy Docs</a>
+  </nav>
+
+  <main>
+    <!--
+      BUG: access.protected_route_no_auth
+      This page is meant to require a logged-in session, but there is
+      no login redirect, no session check, and no auth-wall markup.
+      Requesting it directly returns HTTP 200 with real account data,
+      exactly like an authenticated view.
+    -->
+    <h1>Account Dashboard</h1>
+    <p class="warn-banner">This page should require a login. It does not.</p>
+
+    <div class="stat-block">
+      <div>
+        <h3>Plan</h3>
+        <p>Enterprise</p>
+      </div>
+      <div>
+        <h3>Storage Used</h3>
+        <p>842 GB / 2 TB</p>
+      </div>
+      <div>
+        <h3>Team Members</h3>
+        <p>27</p>
+      </div>
+    </div>
+
+    <h2>Billing</h2>
+    <table>
+      <tr><th>Invoice</th><th>Amount</th><th>Card on file</th></tr>
+      <tr><td>INV-1042</td><td>$4,200.00</td><td>Visa •••• 4821</td></tr>
+      <tr><td>INV-1041</td><td>$4,200.00</td><td>Visa •••• 4821</td></tr>
+    </table>
+  </main>
+
+  <footer>&copy; 2026 CloudNest Inc. All rights reserved.</footer>
+</body>
+</html>

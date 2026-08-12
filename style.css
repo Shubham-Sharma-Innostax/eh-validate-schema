@@ -1,0 +1,134 @@
+/* CloudNest demo styles — NOTE: this file intentionally contains
+   layout bugs used to validate the defect-scanning lane. See
+   /bugs-manifest.json for the full list. */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  color: #222;
+  background: #fafafa;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 24px;
+  background: #1f2a44;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+nav a:hover { text-decoration: underline; }
+
+.logo-img {
+  height: 36px;
+  margin-right: 12px;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.hero {
+  padding: 40px 0;
+}
+
+button.cta {
+  background: #3b6fe0;
+  color: #fff;
+  border: none;
+  padding: 12px 22px;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* BUG: fixed pixel width wider than any mobile viewport, and wider
+   than the containing <main>, with no max-width / overflow control.
+   Causes horizontal scroll on desktop and mobile alike. */
+.wide-banner {
+  width: 1600px;
+  background: #eef2ff;
+  padding: 20px;
+  margin: 24px 0;
+  box-sizing: border-box;
+}
+
+/* BUG: two elements intentionally positioned to overlap. */
+.overlap-wrap {
+  position: relative;
+  height: 140px;
+  margin: 24px 0;
+}
+
+.overlap-a, .overlap-b {
+  position: absolute;
+  top: 0;
+  left: 40px;
+  width: 320px;
+  height: 100px;
+  padding: 14px;
+  box-sizing: border-box;
+  border-radius: 6px;
+}
+
+.overlap-a {
+  background: #ffe3e3;
+  z-index: 1;
+}
+
+.overlap-b {
+  background: #d7f5dd;
+  left: 70px;
+  top: 25px;
+  z-index: 2;
+}
+
+.stat-block {
+  display: flex;
+  gap: 24px;
+  margin: 20px 0;
+}
+
+.stat-block div {
+  background: #fff;
+  border: 1px solid #e2e2e2;
+  padding: 16px;
+  border-radius: 6px;
+  flex: 1;
+}
+
+footer {
+  padding: 24px;
+  text-align: center;
+  color: #888;
+  font-size: 13px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.warn-banner {
+  background: #fff4e5;
+  border: 1px solid #f0c36d;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 16px;
+}

@@ -1,140 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EnergyHire Job Feeds - Index</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f7f9fc;
-            padding: 20px;
-            margin: 0;
-            color: #333;
-        }
-        
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: #fff;
-            border-radius: 10px;
-            padding: 30px;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-        }
-        
-        h1 {
-            text-align: center;
-            color: #0073e6;
-            margin-bottom: 30px;
-            font-size: 2.5em;
-        }
-        
-        .job-links {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-        
-        .job-link {
-            background: #f8f9fa;
-            border: 1px solid #e9ecef;
-            border-radius: 8px;
-            padding: 20px;
-            text-decoration: none;
-            color: #333;
-            transition: all 0.3s ease;
-        }
-        
-        .job-link:hover {
-            background: #e3f2fd;
-            border-color: #0073e6;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 8px rgba(0, 115, 230, 0.2);
-        }
-        
-        .job-link h2 {
-            color: #0073e6;
-            margin: 0 0 10px 0;
-            font-size: 1.4em;
-        }
-        
-        .job-link p {
-            margin: 0;
-            color: #666;
-            font-size: 1em;
-        }
-        
-        .date-range {
-            font-weight: bold;
-            color: #0073e6;
-        }
-        
-        .description {
-            margin-top: 10px;
-            font-style: italic;
-            color: #888;
-        }
-    </style>
+  <!-- BUG: content.missing_favicon — no <link rel="icon"> anywhere on the site -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CloudNest — Cloud Storage for Teams</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>EnergyHire Job Feeds</h1>
-        
-        <div class="job-links">
-            <a href="jobs-august11.html" class="job-link" target="_blank">
-                <h2>Jobs from August 11th</h2>
-                <p><span class="date-range">Date:</span> August 11, 2024</p>
-                <p class="description">View job listings and schema data for August 11th</p>
-            </a>
-            
-            <a href="jobs-august12.html" class="job-link" target="_blank">
-                <h2>Jobs from August 12th</h2>
-                <p><span class="date-range">Date:</span> August 12, 2024</p>
-                <p class="description">View job listings and schema data for August 12th</p>
-            </a>
-            
-            <a href="jobs-august13.html" class="job-link" target="_blank">
-                <h2>Jobs from August 13th</h2>
-                <p><span class="date-range">Date:</span> August 13, 2024</p>
-                <p class="description">View job listings and schema data for August 13th</p>
-            </a>
-            
-            <a href="jobs-august14.html" class="job-link" target="_blank">
-                <h2>Jobs from August 14th</h2>
-                <p><span class="date-range">Date:</span> August 14, 2024</p>
-                <p class="description">View job listings and schema data for August 14th</p>
-            </a>
-            
-            <a href="jobs-august18.html" class="job-link" target="_blank">
-                <h2>Jobs from August 15th to 18th</h2>
-                <p><span class="date-range">Date:</span> August 18, 2024</p>
-                <p class="description">View job listings and schema data for August 18th</p>
-            </a>
-            
-            <a href="jobs-august19.html" class="job-link" target="_blank">
-                <h2>Jobs from August 19th</h2>
-                <p><span class="date-range">Date:</span> August 19, 2024</p>
-                <p class="description">View job listings and schema data for August 19th</p>
-            </a>
-            
-            <a href="jobs-august20.html" class="job-link" target="_blank">
-                <h2>Jobs from August 20th</h2>
-                <p><span class="date-range">Date:</span> August 20, 2024</p>
-                <p class="description">View job listings and schema data for August 20th</p>
-            </a>
-            
-            <a href="jobs-august21.html" class="job-link" target="_blank">
-                <h2>Jobs from August 21st</h2>
-                <p><span class="date-range">Date:</span> August 21, 2024</p>
-                <p class="description">View job listings and schema data for August 21st</p>
-            </a>
-            
-            <a href="jobs-august22.html" class="job-link" target="_blank">
-                <h2>Jobs from August 22nd</h2>
-                <p><span class="date-range">Date:</span> August 22, 2024</p>
-                <p class="description">View job listings and schema data for August 22nd</p>
-            </a>
-        </div>
+
+  <nav>
+    <!-- BUG: ui.broken_image (also reads as missing logo) — file does not exist -->
+    <img class="logo-img" src="images/logo.png" alt="CloudNest Logo">
+    <a href="index.html">Home</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="admin.html">Admin</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html">Contact</a>
+    <!-- BUG: links.nav_404 — old-docs.html does not exist on this site -->
+    <a href="old-docs.html">Legacy Docs</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <h1>Welcome to CloudNest</h1>
+      <!-- BUG: content.typo — multiple misspellings / grammar errors -->
+      <p>
+        CloudNest help you to growing your business fastly by giving your team
+        a seperate, secure place to store files. We gaurantee you will
+        recieve results within the first week, or your money back — no
+        questions ask.
+      </p>
+      <button class="cta">Get Started</button>
+      <!-- BUG: functional.dead_cta — button has no href, type, or handler -->
+    </section>
+
+    <!-- BUG: content.heading_mismatch — jumps from h1 straight to h4, skipping h2/h3 -->
+    <h4>Why Choose Us</h4>
+    <p>
+      Our platform is trusted by fast-growing companies who wants a partner
+      that dont let them down.
+    </p>
+
+    <div class="wide-banner">
+      <!-- BUG: ui.overflow_horizontal — fixed 1600px width forces horizontal scroll -->
+      <strong>Limited time offer:</strong> Save 20% on annual plans. Offer valid until TBD.
+      <!-- BUG: content.placeholder_text — "TBD" left in live copy -->
     </div>
+
+    <h2>Pricing Preview</h2>
+    <div class="stat-block">
+      <div>
+        <h3>Active Users</h3>
+        <p>undefined</p>
+        <!-- BUG: content.placeholder_text — literal "undefined" rendered in copy -->
+      </div>
+      <div>
+        <h3>Uptime</h3>
+        <p>99.9%</p>
+      </div>
+      <div>
+        <h3>Support Tickets Closed</h3>
+        <p>[object Object]</p>
+        <!-- BUG: content.placeholder_text — unserialized object leaked into copy -->
+      </div>
+    </div>
+
+    <div class="overlap-wrap">
+      <div class="overlap-a">
+        <strong>Customer Story</strong>
+        <p>“CloudNest doubled our team's output.”</p>
+      </div>
+      <div class="overlap-b">
+        <strong>Security Badge</strong>
+        <p>SOC 2 Type II Certified</p>
+      </div>
+      <!-- BUG: ui.overlapping_elements — the two cards above intentionally overlap -->
+    </div>
+
+    <h2>About This Section</h2>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
+      tempor incididunt ut labore et dolore magna aliqua.
+    </p>
+    <!-- BUG: content.placeholder_text — lorem ipsum left in published copy -->
+
+    <p>Questions? Call us at xxx-xxx-xxxx.</p>
+    <!-- BUG: content.placeholder_text — placeholder phone number -->
+  </main>
+
+  <footer>&copy; 2026 CloudNest Inc. All rights reserved.</footer>
 </body>
 </html>

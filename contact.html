@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — CloudNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <img class="logo-img" src="images/logo.png" alt="CloudNest Logo">
+    <a href="index.html">Home</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="admin.html">Admin</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html">Contact</a>
+    <a href="old-docs.html">Legacy Docs</a>
+  </nav>
+
+  <main>
+    <h1>Contact Us</h1>
+    <p>Have a question? Send us a message and we'll get back to you.</p>
+
+    <!-- BUG: functional.form_submits_to_error_page — every submission,
+         valid or not, lands on the generic error page -->
+    <form action="error.html" method="get">
+      <p>
+        <label>Name<br><input type="text" name="name"></label>
+      </p>
+      <p>
+        <label>Email<br><input type="email" name="email"></label>
+      </p>
+      <p>
+        <label>Message<br><textarea name="message" rows="4" cols="40"></textarea></label>
+      </p>
+      <button class="cta" type="submit">Send Message</button>
+    </form>
+  </main>
+
+  <footer>&copy; 2026 CloudNest Inc. All rights reserved.</footer>
+</body>
+</html>

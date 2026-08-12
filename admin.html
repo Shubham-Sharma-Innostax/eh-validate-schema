@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — CloudNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <img class="logo-img" src="images/logo.png" alt="CloudNest Logo">
+    <a href="index.html">Home</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="admin.html">Admin</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html">Contact</a>
+    <a href="old-docs.html">Legacy Docs</a>
+  </nav>
+
+  <main>
+    <!--
+      BUG: access.protected_route_no_auth
+      /admin.html should require an authenticated admin session.
+      There is no login gate here — anyone gets 200 + admin content.
+    -->
+    <h1>Admin Panel</h1>
+    <p class="warn-banner">This page should require admin login. It does not.</p>
+
+    <h2>All Users</h2>
+    <table>
+      <tr><th>Email</th><th>Role</th><th>Status</th></tr>
+      <tr><td>priya@example.com</td><td>Admin</td><td>Active</td></tr>
+      <tr><td>daniel@example.com</td><td>Member</td><td>Active</td></tr>
+      <tr><td>sara@example.com</td><td>Member</td><td>Suspended</td></tr>
+    </table>
+
+    <h2>Feature Flags</h2>
+    <table>
+      <tr><th>Flag</th><th>Enabled</th></tr>
+      <tr><td>new_billing_flow</td><td>true</td></tr>
+      <tr><td>beta_ai_search</td><td>false</td></tr>
+    </table>
+  </main>
+
+  <footer>&copy; 2026 CloudNest Inc. All rights reserved.</footer>
+</body>
+</html>

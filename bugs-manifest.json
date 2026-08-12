@@ -1,0 +1,212 @@
+{
+  "site_name": "CloudNest demo site",
+  "purpose": "Fixture site with known, intentionally-injected defects for validating the 'defects' analyzer lane (content/copy, access control, UI/layout, common functionality).",
+  "generated": "2026-08-12",
+  "pages": {
+    "index.html": "Homepage",
+    "pricing.html": "Pricing (control page — no injected defects)",
+    "dashboard.html": "Account dashboard (should require auth)",
+    "admin.html": "Admin panel (should require auth)",
+    "cart.html": "Shopping cart",
+    "contact.html": "Contact form",
+    "error.html": "Generic error page (form landing target)",
+    "old-docs.html": "Referenced in nav but does not exist (intentional 404)"
+  },
+  "bugs": [
+    {
+      "id": "BUG-001",
+      "category": "ui_layout",
+      "check_id": "ui.missing_favicon",
+      "title": "No favicon defined anywhere on the site",
+      "description": "No <link rel=\"icon\"> tag exists in the <head> of any page.",
+      "page_url": "/index.html",
+      "applies_to_all_pages": true,
+      "severity": "low",
+      "expected_state": "REPRODUCED"
+    },
+    {
+      "id": "BUG-002",
+      "category": "ui_layout",
+      "check_id": "ui.broken_image",
+      "title": "Nav logo image is broken on every page",
+      "description": "<img class=\"logo-img\" src=\"images/logo.png\"> — the file images/logo.png does not exist, so naturalWidth === 0 on load.",
+      "page_url": "/index.html",
+      "applies_to_all_pages": true,
+      "severity": "medium",
+      "expected_state": "REPRODUCED"
+    },
+    {
+      "id": "BUG-003",
+      "category": "content_copy",
+      "check_id": "content.typo",
+      "title": "Multiple typos and grammar errors in hero copy",
+      "description": "Hero paragraph contains 'recieve', 'seperate', 'gaurantee', 'help you to growing your business fastly', 'questions ask'.",
+      "page_url": "/index.html",
+      "severity": "low",
+      "expected_state": "REPRODUCED"
+    },
+    {
+      "id": "BUG-004",
+      "category": "content_copy",
+      "check_id": "content.heading_mismatch",
+      "title": "Heading levels skip from h1 to h4",
+      "description": "'Welcome to CloudNest' is an <h1>, immediately followed by an <h4> 'Why Choose Us', skipping h2/h3.",
+      "page_url": "/index.html",
+      "severity": "low",
+      "expected_state": "REPRODUCED"
+    },
+    {
+      "id": "BUG-005",
+      "category": "content_copy",
+      "check_id": "content.placeholder_text",
+      "title": "'TBD' left in live promo copy",
+      "description": "Wide banner reads 'Offer valid until TBD.'",
+      "page_url": "/index.html",
+      "severity": "medium",
+      "expected_state": "REPRODUCED"
+    },
+    {
+      "id": "BUG-006",
+      "category": "content_copy",
+      "check_id": "content.placeholder_text",
+      "title": "Literal 'undefined' rendered as a stat value",
+      "description": "'Active Users' stat block renders the string 'undefined' instead of a number.",
+      "page_url": "/index.html",
+      "severity": "medium",
+      "expected_state": "REPRODUCED"
+    },
+    {
+      "id": "BUG-007",
+      "category": "content_copy",
+      "check_id": "content.placeholder_text",
+      "title": "'[object Object]' leaked into copy",
+      "description": "'Support Tickets Closed' stat block renders '[object Object]' instead of a number.",
+      "page_url": "/index.html",
+      "severity": "medium",
+      "expected_state": "REPRODUCED"
+    },
+    {
+      "id": "BUG-008",
+      "category": "content_copy",
+      "check_id": "content.placeholder_text",
+      "title": "Lorem ipsum left in published section",
+      "description": "'About This Section' contains unreplaced 'Lorem ipsum dolor sit amet...' text.",
+      "page_url": "/index.html",
+      "severity": "medium",
+      "expected_state": "REPRODUCED"
+    },
+    {
+      "id": "BUG-009",
+      "category": "content_copy",
+      "check_id": "content.placeholder_text",
+      "title": "Placeholder phone number",
+      "description": "Footer/body text lists 'xxx-xxx-xxxx' as the support phone number.",
+      "page_url": "/index.html",
+      "severity": "low",
+      "expected_state": "REPRODUCED"
+    },
+    {
+      "id": "BUG-010",
+      "category": "ui_layout",
+      "check_id": "ui.overflow_horizontal",
+      "title": "Fixed-width promo banner causes horizontal scroll",
+      "description": ".wide-banner is hardcoded to width: 1600px with no max-width or responsive rule, overflowing the 960px main container and any mobile viewport.",
+      "page_url": "/index.html",
+      "severity": "medium",
+      "expected_state": "REPRODUCED"
+    },
+    {
+      "id": "BUG-011",
+      "category": "ui_layout",
+      "check_id": "ui.overlapping_elements",
+      "title": "Customer story card overlaps security badge card",
+      "description": ".overlap-a and .overlap-b are both absolutely positioned with intersecting coordinates, causing visible overlap.",
+      "page_url": "/index.html",
+      "severity": "medium",
+      "expected_state": "REPRODUCED"
+    },
+    {
+      "id": "BUG-012",
+      "category": "functional",
+      "check_id": "functional.dead_cta",
+      "title": "'Get Started' button does nothing",
+      "description": "Hero CTA <button class=\"cta\">Get Started</button> has no href, type, or click handler.",
+      "page_url": "/index.html",
+      "severity": "high",
+      "expected_state": "REPRODUCED"
+    },
+    {
+      "id": "BUG-013",
+      "category": "links",
+      "check_id": "links.nav_404",
+      "title": "Primary nav links to a page that doesn't exist",
+      "description": "'Legacy Docs' nav item links to old-docs.html, which returns 404 on every page it appears on.",
+      "page_url": "/index.html",
+      "applies_to_all_pages": true,
+      "severity": "high",
+      "expected_state": "REPRODUCED"
+    },
+    {
+      "id": "BUG-014",
+      "category": "access_control",
+      "check_id": "access.protected_route_no_auth",
+      "title": "/dashboard.html exposed without authentication",
+      "description": "Dashboard page returns 200 with real account/billing data and no login redirect or session check.",
+      "page_url": "/dashboard.html",
+      "severity": "critical",
+      "expected_state": "REPRODUCED"
+    },
+    {
+      "id": "BUG-015",
+      "category": "access_control",
+      "check_id": "access.protected_route_no_auth",
+      "title": "/admin.html exposed without authentication",
+      "description": "Admin panel returns 200 with user list and feature flags, with no login redirect or session check.",
+      "page_url": "/admin.html",
+      "severity": "critical",
+      "expected_state": "REPRODUCED"
+    },
+    {
+      "id": "BUG-016",
+      "category": "functional",
+      "check_id": "functional.empty_cart_with_items",
+      "title": "Cart says 'empty' while showing items and a total",
+      "description": "Page displays 'Your cart is empty.' directly above a populated line-item table and a non-zero total ($328.00).",
+      "page_url": "/cart.html",
+      "severity": "high",
+      "expected_state": "REPRODUCED"
+    },
+    {
+      "id": "BUG-017",
+      "category": "functional",
+      "check_id": "functional.form_submits_to_error_page",
+      "title": "Contact form always lands on the error page",
+      "description": "Form action is hardcoded to error.html with method=get, so any submission (valid or not) routes to the generic error page instead of a success/confirmation state.",
+      "page_url": "/contact.html",
+      "severity": "high",
+      "expected_state": "REPRODUCED"
+    }
+  ],
+  "control_pages": [
+    {
+      "page_url": "/pricing.html",
+      "note": "No intentional defects beyond the sitewide favicon/logo issues (BUG-001, BUG-002) and the nav 404 (BUG-013), which apply to every page's shared nav/head. Use this page to check for false positives on content/functional checks."
+    }
+  ],
+  "summary_counts": {
+    "total_bugs": 17,
+    "by_category": {
+      "content_copy": 7,
+      "ui_layout": 4,
+      "access_control": 2,
+      "functional": 3,
+      "links": 1
+    },
+    "by_severity": {
+      "critical": 2,
+      "high": 4,
+      "medium": 6,
+      "low": 5
+    }
+  }
+}
