@@ -1,140 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EnergyHire Job Feeds - Index</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f7f9fc;
-            padding: 20px;
-            margin: 0;
-            color: #333;
-        }
-        
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: #fff;
-            border-radius: 10px;
-            padding: 30px;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-        }
-        
-        h1 {
-            text-align: center;
-            color: #0073e6;
-            margin-bottom: 30px;
-            font-size: 2.5em;
-        }
-        
-        .job-links {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-        
-        .job-link {
-            background: #f8f9fa;
-            border: 1px solid #e9ecef;
-            border-radius: 8px;
-            padding: 20px;
-            text-decoration: none;
-            color: #333;
-            transition: all 0.3s ease;
-        }
-        
-        .job-link:hover {
-            background: #e3f2fd;
-            border-color: #0073e6;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 8px rgba(0, 115, 230, 0.2);
-        }
-        
-        .job-link h2 {
-            color: #0073e6;
-            margin: 0 0 10px 0;
-            font-size: 1.4em;
-        }
-        
-        .job-link p {
-            margin: 0;
-            color: #666;
-            font-size: 1em;
-        }
-        
-        .date-range {
-            font-weight: bold;
-            color: #0073e6;
-        }
-        
-        .description {
-            margin-top: 10px;
-            font-style: italic;
-            color: #888;
-        }
-    </style>
+<meta charset="UTF-8">
+<title>Brightleaf</title>
+<!-- ISSUE #14/#15: no <meta name="description"> tag at all -> 0 characters, fails lower limit of 120 -->
+<!-- ISSUE #10: no <link rel="canonical"> tag on an indexable page -->
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>EnergyHire Job Feeds</h1>
-        
-        <div class="job-links">
-            <a href="jobs-august11.html" class="job-link" target="_blank">
-                <h2>Jobs from August 11th</h2>
-                <p><span class="date-range">Date:</span> August 11, 2024</p>
-                <p class="description">View job listings and schema data for August 11th</p>
-            </a>
-            
-            <a href="jobs-august12.html" class="job-link" target="_blank">
-                <h2>Jobs from August 12th</h2>
-                <p><span class="date-range">Date:</span> August 12, 2024</p>
-                <p class="description">View job listings and schema data for August 12th</p>
-            </a>
-            
-            <a href="jobs-august13.html" class="job-link" target="_blank">
-                <h2>Jobs from August 13th</h2>
-                <p><span class="date-range">Date:</span> August 13, 2024</p>
-                <p class="description">View job listings and schema data for August 13th</p>
-            </a>
-            
-            <a href="jobs-august14.html" class="job-link" target="_blank">
-                <h2>Jobs from August 14th</h2>
-                <p><span class="date-range">Date:</span> August 14, 2024</p>
-                <p class="description">View job listings and schema data for August 14th</p>
-            </a>
-            
-            <a href="jobs-august18.html" class="job-link" target="_blank">
-                <h2>Jobs from August 15th to 18th</h2>
-                <p><span class="date-range">Date:</span> August 18, 2024</p>
-                <p class="description">View job listings and schema data for August 18th</p>
-            </a>
-            
-            <a href="jobs-august19.html" class="job-link" target="_blank">
-                <h2>Jobs from August 19th</h2>
-                <p><span class="date-range">Date:</span> August 19, 2024</p>
-                <p class="description">View job listings and schema data for August 19th</p>
-            </a>
-            
-            <a href="jobs-august20.html" class="job-link" target="_blank">
-                <h2>Jobs from August 20th</h2>
-                <p><span class="date-range">Date:</span> August 20, 2024</p>
-                <p class="description">View job listings and schema data for August 20th</p>
-            </a>
-            
-            <a href="jobs-august21.html" class="job-link" target="_blank">
-                <h2>Jobs from August 21st</h2>
-                <p><span class="date-range">Date:</span> August 21, 2024</p>
-                <p class="description">View job listings and schema data for August 21st</p>
-            </a>
-            
-            <a href="jobs-august22.html" class="job-link" target="_blank">
-                <h2>Jobs from August 22nd</h2>
-                <p><span class="date-range">Date:</span> August 22, 2024</p>
-                <p class="description">View job listings and schema data for August 22nd</p>
-            </a>
-        </div>
-    </div>
+<header class="site-header">
+  <div class="brand">Brightleaf Supply Co.</div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="diy-renovation-tips.html">Blog</a></li>
+      <li><a href="our services.html">Our Services (PDF)</a></li>
+      <li><a href="commercial-grade-galvanized-steel-brackets-and-heavy-duty-fasteners-for-large-scale-construction-and-industrial-projects.html">Brackets</a></li>
+      <li><a href="señor-hardware-deals.html">Deals</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- ISSUE #1: this H1 is duplicated verbatim on about.html -->
+  <h1>Quality Supplies for Every Job</h1>
+
+  <!-- Control image: correct alt text, correct width/height, well under 100KB — no issue -->
+  <img src="images/hero.jpg" alt="Brightleaf Supply Co storefront with wooden hanging sign" width="800" height="400">
+
+  <h2>Why Choose Brightleaf Supply Co</h2>
+  <p>For over three decades, Brightleaf Supply Co has been the go-to hardware store for
+  contractors, builders, and weekend do-it-yourselfers alike. We stock everything from
+  fasteners and lumber to power tools and paint, all backed by staff who actually know
+  how to use them.</p>
+
+  <h2>Visit Us Today</h2>
+  <p>Our flagship store is open seven days a week. Stop by for expert advice, or browse
+  our full catalog online before you come in so you know exactly where to find what you need.</p>
+</main>
+
+<footer>
+  &copy; 2026 Brightleaf Supply Co. · <a href="about.html">About</a> · <a href="services.html">Services</a>
+</footer>
 </body>
 </html>
