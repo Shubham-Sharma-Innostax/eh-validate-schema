@@ -1,140 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EnergyHire Job Feeds - Index</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f7f9fc;
-            padding: 20px;
-            margin: 0;
-            color: #333;
-        }
-        
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: #fff;
-            border-radius: 10px;
-            padding: 30px;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-        }
-        
-        h1 {
-            text-align: center;
-            color: #0073e6;
-            margin-bottom: 30px;
-            font-size: 2.5em;
-        }
-        
-        .job-links {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-        
-        .job-link {
-            background: #f8f9fa;
-            border: 1px solid #e9ecef;
-            border-radius: 8px;
-            padding: 20px;
-            text-decoration: none;
-            color: #333;
-            transition: all 0.3s ease;
-        }
-        
-        .job-link:hover {
-            background: #e3f2fd;
-            border-color: #0073e6;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 8px rgba(0, 115, 230, 0.2);
-        }
-        
-        .job-link h2 {
-            color: #0073e6;
-            margin: 0 0 10px 0;
-            font-size: 1.4em;
-        }
-        
-        .job-link p {
-            margin: 0;
-            color: #666;
-            font-size: 1em;
-        }
-        
-        .date-range {
-            font-weight: bold;
-            color: #0073e6;
-        }
-        
-        .description {
-            margin-top: 10px;
-            font-style: italic;
-            color: #888;
-        }
-    </style>
+<meta charset="UTF-8">
+<!-- ISSUE #16/#17: title is 12 characters, well under the 30-char / 285px floor -->
+<title>Cedar Ridge</title>
+<!-- ISSUE #14/#15: no <meta name="description"> tag at all -> 0 characters -->
+<!-- ISSUE #10: no <link rel="canonical"> tag on an indexable page -->
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>EnergyHire Job Feeds</h1>
-        
-        <div class="job-links">
-            <a href="jobs-august11.html" class="job-link" target="_blank">
-                <h2>Jobs from August 11th</h2>
-                <p><span class="date-range">Date:</span> August 11, 2024</p>
-                <p class="description">View job listings and schema data for August 11th</p>
-            </a>
-            
-            <a href="jobs-august12.html" class="job-link" target="_blank">
-                <h2>Jobs from August 12th</h2>
-                <p><span class="date-range">Date:</span> August 12, 2024</p>
-                <p class="description">View job listings and schema data for August 12th</p>
-            </a>
-            
-            <a href="jobs-august13.html" class="job-link" target="_blank">
-                <h2>Jobs from August 13th</h2>
-                <p><span class="date-range">Date:</span> August 13, 2024</p>
-                <p class="description">View job listings and schema data for August 13th</p>
-            </a>
-            
-            <a href="jobs-august14.html" class="job-link" target="_blank">
-                <h2>Jobs from August 14th</h2>
-                <p><span class="date-range">Date:</span> August 14, 2024</p>
-                <p class="description">View job listings and schema data for August 14th</p>
-            </a>
-            
-            <a href="jobs-august18.html" class="job-link" target="_blank">
-                <h2>Jobs from August 15th to 18th</h2>
-                <p><span class="date-range">Date:</span> August 18, 2024</p>
-                <p class="description">View job listings and schema data for August 18th</p>
-            </a>
-            
-            <a href="jobs-august19.html" class="job-link" target="_blank">
-                <h2>Jobs from August 19th</h2>
-                <p><span class="date-range">Date:</span> August 19, 2024</p>
-                <p class="description">View job listings and schema data for August 19th</p>
-            </a>
-            
-            <a href="jobs-august20.html" class="job-link" target="_blank">
-                <h2>Jobs from August 20th</h2>
-                <p><span class="date-range">Date:</span> August 20, 2024</p>
-                <p class="description">View job listings and schema data for August 20th</p>
-            </a>
-            
-            <a href="jobs-august21.html" class="job-link" target="_blank">
-                <h2>Jobs from August 21st</h2>
-                <p><span class="date-range">Date:</span> August 21, 2024</p>
-                <p class="description">View job listings and schema data for August 21st</p>
-            </a>
-            
-            <a href="jobs-august22.html" class="job-link" target="_blank">
-                <h2>Jobs from August 22nd</h2>
-                <p><span class="date-range">Date:</span> August 22, 2024</p>
-                <p class="description">View job listings and schema data for August 22nd</p>
-            </a>
-        </div>
-    </div>
+<header class="site-header">
+  <div class="brand">Cedar Ridge Outdoor Gear</div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="packing-guide.html">Journal</a></li>
+      <li><a href="trail maps.html">Trail Maps</a></li>
+      <li><a href="ultralight-backpacking-tents-sleeping-bags-and-cooking-systems-for-thru-hikers-and-weekend-adventurers.html">Ultralight Gear</a></li>
+      <li><a href="río-canyon-expedition-bundle.html">Expeditions</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- ISSUE #1: this H1 is duplicated verbatim on shop.html -->
+  <h1>Gear Up for Your Next Adventure</h1>
+
+  <p>Cedar Ridge Outdoor Gear has been outfitting hikers, climbers, and weekend campers
+  since 1994. Everything we sell has been field-tested by our own staff before it ever
+  reaches the shelf.</p>
+
+  <!-- Correctly implemented decorative image: purely visual divider with no informational
+       content, so an explicit empty alt="" is the right call (not a missing-alt issue). -->
+  <img src="images/divider.png" alt="" width="120" height="24">
+
+  <h2>Why Hikers Trust Us</h2>
+  <p>From day packs to full expedition kits, we carry gear chosen for durability first —
+  not just what looks good on a shelf.</p>
+</main>
+
+<footer>
+  &copy; 2026 Cedar Ridge Outdoor Gear · <a href="about.html">About</a> · <a href="shop.html">Shop</a>
+</footer>
 </body>
 </html>

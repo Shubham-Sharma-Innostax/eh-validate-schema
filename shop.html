@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shop All Outdoor Gear | Cedar Ridge</title>
+<meta name="description" content="Browse tents, sleeping bags, backpacks, and cookware, all field-tested by the Cedar Ridge Outdoor Gear team before it hits the shelf.">
+<!-- ISSUE #11: canonical points to a page that was removed and returns 404 -->
+<link rel="canonical" href="https://cedarridgegear.example.com/shop-legacy-catalog.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">Cedar Ridge Outdoor Gear</div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="packing-guide.html">Journal</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- ISSUE #1: duplicate of the H1 on index.html -->
+  <h1>Gear Up for Your Next Adventure</h1>
+
+  <!-- ISSUE #9: has alt text, but no width/height, so the browser can't reserve layout
+       space before the image loads (Cumulative Layout Shift risk) -->
+  <img src="images/shop-hero.jpg" alt="Rows of backpacks and tents displayed on the Cedar Ridge showroom floor">
+
+  <!-- ISSUE #4: substantial body content, but no H2 anywhere on this page -->
+  <p>Every category below is organized by activity, not just product type, so you can
+  shop for a three-day summit push or a car-camping weekend without wading through
+  gear you don't need.</p>
+
+  <p>New arrivals are tagged at the top of each category. Trade-in credit is available
+  on select used gear at checkout, in-store or online.</p>
+</main>
+
+<footer>
+  &copy; 2026 Cedar Ridge Outdoor Gear · <a href="index.html">Home</a> · <a href="about.html">About</a>
+</footer>
+</body>
+</html>
