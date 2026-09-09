@@ -1,0 +1,9 @@
+KRA Area,Evidence Type,Ticket/PR/Commit,Repository,Description,GitHub URL
+PR,PR,100,ai-qa-scanner,Scan pause/resume PR,https://github.com/Innostax/ai-qa-scanner/pull/100
+PR,PR,159,ai-qa-scanner,Cancel with partial report,https://github.com/Innostax/ai-qa-scanner/pull/159
+PR,PR,137,ai-qa-scanner,Remove Python-side DDL,https://github.com/Innostax/ai-qa-scanner/pull/137
+PR,PR,154,ai-qa-scanner,CSV/Xls processing,https://github.com/Innostax/ai-qa-scanner/pull/154
+PR,PR,11,be-qa-scanner,Scan pause/resume,https://github.com/Innostax/be-qa-scanner/pull/11
+PR,PR,9,fe-qa-scanner,Scan pause/resume,https://github.com/Innostax/fe-qa-scanner/pull/9
+
+(Where evidence could not be determined from GitHub API within the range, marked N/A.)

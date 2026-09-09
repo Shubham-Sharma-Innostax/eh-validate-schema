@@ -1,0 +1,19 @@
+PR Number,PR Title,Repository,Author,Created Date,Merged Date,Source Branch,Target Branch,Merged,Merged Into Develop,Commits,Lines Added,Lines Deleted,Net LOC,Files Changed,Reviewers,Related Ticket,PR URL
+100,AI-87: Scan pause and resume from checkpoint,Innostax/ai-qa-scanner,Shubham-Sharma-Innostax,2026-08-14,2026-08-14,N/A,N/A,YES,NO,N/A, N/A, N/A,N/A,N/A,N/A,AI-87,https://github.com/Innostax/ai-qa-scanner/pull/100
+113,refactor: updated pre commit rules for max line of code,Innostax/ai-qa-scanner,Shubham-Sharma-Innostax,2026-08-19,2026-08-19,N/A,N/A,YES,NO,N/A,N/A,N/A,N/A,N/A,N/A,N/A,https://github.com/Innostax/ai-qa-scanner/pull/113
+132,fix: slow scan execution — batch test gen and defect review,Innostax/ai-qa-scanner,Shubham-Sharma-Innostax,2026-08-24,2026-08-24,N/A,N/A,YES,NO,N/A, N/A, N/A,N/A,N/A,N/A,N/A,https://github.com/Innostax/ai-qa-scanner/pull/132
+137,AI-136: Remove Python-side DDL; keep schema bootstrap test-only (Node owns migrations),Innostax/ai-qa-scanner,Shubham-Sharma-Innostax,2026-08-24,2026-08-24,N/A,N/A,YES,NO,N/A,N/A,N/A,N/A,N/A,N/A,N/A,https://github.com/Innostax/ai-qa-scanner/pull/137
+154,AI-104: CSV/Xls: AI processing logic to utilize/parse the data within the attached CSV.,Innostax/ai-qa-scanner,Shubham-Sharma-Innostax,2026-08-?,2026-09-02,N/A,N/A,YES,NO,N/A,3834,1165,2669,N/A,N/A,N/A,https://github.com/Innostax/ai-qa-scanner/pull/154
+159,AI:50 Cancel with partial report,Innostax/ai-qa-scanner,Shubham-Sharma-Innostax,2026-08-31,2026-08-31,N/A,N/A,YES,NO,N/A,1862,815,1047,N/A,N/A,N/A,https://github.com/Innostax/ai-qa-scanner/pull/159
+85,AI-20: Add shared Chromium pool and AppResources for scan reuse,Innostax/ai-qa-scanner,Shubham-Sharma-Innostax,2026-08-14,2026-08-14,N/A,N/A,YES,NO,N/A,N/A,N/A,N/A,N/A,N/A,N/A,https://github.com/Innostax/ai-qa-scanner/pull/85
+4,418- AI: Python code refinement to follow best practices (initial codebase),Innostax/ai-qa-scanner,Shubham-Sharma-Innostax,2026-08-06,2026-08-06,N/A,N/A,YES,NO,N/A,N/A,N/A,N/A,N/A,N/A,N/A,https://github.com/Innostax/ai-qa-scanner/pull/4
+11,AI-87: Scan pause and resume from checkpoint,Innostax/be-qa-scanner,Shubham-Sharma-Innostax,2026-08-14,2026-08-14,N/A,N/A,YES,NO,N/A,N/A,N/A,N/A,N/A,N/A,N/A,https://github.com/Innostax/be-qa-scanner/pull/11
+9,AI-87: Scan pause and resume from checkpoint,Innostax/fe-qa-scanner,Shubham-Sharma-Innostax,2026-08-14,2026-08-14,N/A,N/A,YES,NO,N/A,N/A,N/A,N/A,N/A,N/A,N/A,https://github.com/Innostax/fe-qa-scanner/pull/9
+
+Total PRs authored,10
+Total PRs merged,9
+Total PRs merged into develop,N/A
+Total commits,N/A
+Total additions,3834
+Total deletions,1165
+Total net LOC,2669

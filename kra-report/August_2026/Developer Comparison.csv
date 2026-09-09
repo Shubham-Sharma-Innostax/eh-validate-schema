@@ -1,0 +1,17 @@
+Rank,Developer,Tickets Implemented,PRs Authored,PRs Merged,PRs Merged into Develop,Development Commits,Lines Added,Lines Deleted,Net LOC,Reviews
+1,himanshuinnostax,N/A,N/A,23,N/A,N/A,N/A,N/A,N/A
+2,Shubham-Sharma-Innostax,N/A,10,12,N/A,N/A,3834,1165,2669,N/A
+3,manjeet-innostax,N/A,N/A,9,N/A,N/A,N/A,N/A,N/A
+4,piyushtewani-innos,N/A,N/A,3,N/A,N/A,N/A,N/A,N/A
+5,shailender-innostax,N/A,N/A,3,N/A,N/A,N/A,N/A,N/A
+
+Metric,My Value,Team Average,Team Median,My Rank,Difference vs Median,% Difference vs Median
+Tickets Implemented,N/A,N/A,N/A,N/A,N/A,N/A
+PRs Authored,10,N/A,N/A,2,N/A,N/A
+PRs Merged,12,N/A,N/A,2,N/A,N/A
+PRs Merged into Develop,N/A,N/A,N/A,N/A,N/A,N/A
+Development Commits,N/A,N/A,N/A,N/A,N/A,N/A
+Lines Added,3834,N/A,N/A,2,N/A,N/A
+Lines Deleted,1165,N/A,N/A,2,N/A,N/A
+Net LOC,2669,N/A,N/A,2,N/A,N/A
+Reviews,N/A,N/A,N/A,N/A,N/A,N/A

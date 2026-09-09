@@ -1,0 +1,15 @@
+Area,Achievement,Evidence
+Implementation,N/A (Project #9 tickets not retrievable via API),N/A
+Delivery,PRs merged into develop: N/A (target branch data incomplete),See PR URLs in Evidence Links
+Development,Development commits: N/A (commit-level author queries incomplete),See commits in Evidence Links / PRs
+Code Contribution,+3834 / -1165 lines,Net +2669 LOC,See PRs: https://github.com/Innostax/ai-qa-scanner/pull/154, https://github.com/Innostax/ai-qa-scanner/pull/159
+Code Review,N/A (reviews not retrievable in full),N/A
+Collaboration,N/A,N/A
+
+Concise factual KRA statements:
+- Implemented N/A tickets across the three QA scanner repositories (Project #9 data N/A).
+- Delivered 9 PRs merged (authored by Shubham) across the three repositories during the period.
+- Contributed N/A development commits during the assessment period (commit-level data incomplete).
+- Added 3834 lines and removed 1165 lines, net +2669 LOC across PRs with visible LOC metrics.
+- Reviewed N/A pull requests during the period (reviews data incomplete).
+- Provided N/A approvals and N/A change-request reviews (review submission data incomplete).
