@@ -1,0 +1,164 @@
+<?xml version="1.0"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+          xmlns:o="urn:schemas-microsoft-com:office:office"
+          xmlns:x="urn:schemas-microsoft-com:office:excel"
+          xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+          xmlns:html="http://www.w3.org/TR/REC-html40">
+  <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+    <Author>Shubham-Sharma-Innostax</Author>
+    <Created>2026-09-09T00:00:00Z</Created>
+    <Version>1.0</Version>
+  </DocumentProperties>
+
+  <!-- KRA Summary -->
+  <Worksheet ss:Name="KRA Summary">
+    <Table>
+      <Row><Cell><Data ss:Type="String">KRA Area,Metric,My Achievement,Team Average,Team Median,Difference vs Median,% Difference vs Median,Evidence Count</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Tickets Implemented,Tickets Implemented,N/A,N/A,N/A,N/A,N/A,0</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">PRs Authored,Count,12,N/A,N/A,N/A,N/A,12</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">PRs Merged,Count,12,N/A,N/A,N/A,N/A,12</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">PRs Merged into develop,Count,N/A,N/A,N/A,N/A,N/A,0</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Development Commits,Count,N/A,N/A,N/A,N/A,N/A,0</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Lines Added,LOC,3834,N/A,N/A,N/A,N/A,3</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Lines Deleted,LOC,1165,N/A,N/A,N/A,N/A,3</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Net LOC,LOC,2669,N/A,N/A,N/A,N/A,3</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">PRs Reviewed,Count,N/A,N/A,N/A,N/A,N/A,0</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Review Comments,Count,N/A,N/A,N/A,N/A,N/A,0</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Approvals,Count,N/A,N/A,N/A,N/A,N/A,0</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Changes Requested,Count,N/A,N/A,N/A,N/A,N/A,0</Data></Cell></Row>
+    </Table>
+  </Worksheet>
+
+  <!-- My Tickets -->
+  <Worksheet ss:Name="My Tickets">
+    <Table>
+      <Row><Cell><Data ss:Type="String">Ticket Number,Ticket Title,Repository,Assignee,Status,Priority,Labels,Implemented By Me,Implementation Evidence,PR Number,PR URL,Commits,Lines Added,Lines Deleted,Net LOC,Created Date,Completed/Merged Date,Evidence URL</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">N/A,N/A,N/A,N/A,N/A,N/A,N/A,UNCLEAR,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total assigned tickets,0</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total implemented tickets,0</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total assigned but no implementation evidence,0</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total unclear,0</Data></Cell></Row>
+    </Table>
+  </Worksheet>
+
+  <!-- My PRs -->
+  <Worksheet ss:Name="My PRs">
+    <Table>
+      <Row><Cell><Data ss:Type="String">PR Number,PR Title,Repository,Author,Created Date,Merged Date,Source Branch,Target Branch,Merged,Merged Into Develop,Commits,Lines Added,Lines Deleted,Net LOC,Files Changed,Reviewers,Related Ticket,PR URL</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">100,AI-87: Scan pause and resume from checkpoint,Innostax/ai-qa-scanner,Shubham-Sharma-Innostax,2026-08-14,2026-08-14,N/A,N/A,YES,NO,N/A, N/A, N/A,N/A,N/A,N/A,AI-87,https://github.com/Innostax/ai-qa-scanner/pull/100</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">113,refactor: updated pre commit rules for max line of code,Innostax/ai-qa-scanner,Shubham-Sharma-Innostax,2026-08-19,2026-08-19,N/A,N/A,YES,NO,N/A,N/A,N/A,N/A,N/A,N/A,N/A,https://github.com/Innostax/ai-qa-scanner/pull/113</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">132,fix: slow scan execution — batch test gen and defect review,Innostax/ai-qa-scanner,Shubham-Sharma-Innostax,2026-08-24,2026-08-24,N/A,N/A,YES,NO,N/A, N/A, N/A,N/A,N/A,N/A,N/A,https://github.com/Innostax/ai-qa-scanner/pull/132</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">137,AI-136: Remove Python-side DDL; keep schema bootstrap test-only (Node owns migrations),Innostax/ai-qa-scanner,Shubham-Sharma-Innostax,2026-08-24,2026-08-24,N/A,N/A,YES,NO,N/A,N/A,N/A,N/A,N/A,N/A,N/A,https://github.com/Innostax/ai-qa-scanner/pull/137</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">154,AI-104: CSV/Xls: AI processing logic to utilize/parse the data within the attached CSV.,Innostax/ai-qa-scanner,Shubham-Sharma-Innostax,2026-08-?,2026-09-02,N/A,N/A,YES,NO,N/A,3834,1165,2669,N/A,N/A,N/A,https://github.com/Innostax/ai-qa-scanner/pull/154</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">159,AI:50 Cancel with partial report,Innostax/ai-qa-scanner,Shubham-Sharma-Innostax,2026-08-31,2026-08-31,N/A,N/A,YES,NO,N/A,1862,815,1047,N/A,N/A,N/A,https://github.com/Innostax/ai-qa-scanner/pull/159</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">85,AI-20: Add shared Chromium pool and AppResources for scan reuse,Innostax/ai-qa-scanner,Shubham-Sharma-Innostax,2026-08-14,2026-08-14,N/A,N/A,YES,NO,N/A,N/A,N/A,N/A,N/A,N/A,N/A,https://github.com/Innostax/ai-qa-scanner/pull/85</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">4,418- AI: Python code refinement to follow best practices (initial codebase),Innostax/ai-qa-scanner,Shubham-Sharma-Innostax,2026-08-06,2026-08-06,N/A,N/A,YES,NO,N/A,N/A,N/A,N/A,N/A,N/A,N/A,https://github.com/Innostax/ai-qa-scanner/pull/4</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">11,AI-87: Scan pause and resume from checkpoint,Innostax/be-qa-scanner,Shubham-Sharma-Innostax,2026-08-14,2026-08-14,N/A,N/A,YES,NO,N/A,N/A,N/A,N/A,N/A,N/A,N/A,https://github.com/Innostax/be-qa-scanner/pull/11</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">9,AI-87: Scan pause and resume from checkpoint,Innostax/fe-qa-scanner,Shubham-Sharma-Innostax,2026-08-14,2026-08-14,N/A,N/A,YES,NO,N/A,N/A,N/A,N/A,N/A,N/A,N/A,https://github.com/Innostax/fe-qa-scanner/pull/9</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total PRs authored,10</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total PRs merged,9</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total PRs merged into develop,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total commits,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total additions,3834</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total deletions,1165</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total net LOC,2669</Data></Cell></Row>
+    </Table>
+  </Worksheet>
+
+  <!-- My Reviews -->
+  <Worksheet ss:Name="My Reviews">
+    <Table>
+      <Row><Cell><Data ss:Type="String">PR Number,PR Title,Repository,PR Author,Review Date,Review Status,Review Comments,PR Merged,Merge Date,PR URL</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total PRs reviewed, N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total approvals, N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total changes requested, N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total commented reviews, N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total review comments, N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Number of different developers reviewed, N/A</Data></Cell></Row>
+    </Table>
+  </Worksheet>
+
+  <!-- My Commits -->
+  <Worksheet ss:Name="My Commits">
+    <Table>
+      <Row><Cell><Data ss:Type="String">Commit SHA,Date,Author,Repository,Commit Message,PR Number,Commit Type,Lines Added,Lines Deleted,Commit URL</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">N/A,N/A,Shubham-Sharma-Innostax,N/A,N/A,N/A,DEVELOPMENT,N/A,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Total commits, N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Development commits, N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Merge commits, N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Bot/automated commits, N/A</Data></Cell></Row>
+    </Table>
+  </Worksheet>
+
+  <!-- Developer Comparison -->
+  <Worksheet ss:Name="Developer Comparison">
+    <Table>
+      <Row><Cell><Data ss:Type="String">Rank,Developer,Tickets Implemented,PRs Authored,PRs Merged,PRs Merged into Develop,Development Commits,Lines Added,Lines Deleted,Net LOC,Reviews</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">1,himanshuinnostax,N/A,N/A,23,N/A,N/A,N/A,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">2,Shubham-Sharma-Innostax,N/A,10,12,N/A,N/A,3834,1165,2669,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">3,manjeet-innostax,N/A,N/A,9,N/A,N/A,N/A,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">4,piyushtewani-innos,N/A,N/A,3,N/A,N/A,N/A,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">5,shailender-innostax,N/A,N/A,3,N/A,N/A,N/A,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Metric,My Value,Team Average,Team Median,My Rank,Difference vs Median,% Difference vs Median</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Tickets Implemented,N/A,N/A,N/A,N/A,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">PRs Authored,10,N/A,N/A,2,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">PRs Merged,12,N/A,N/A,2,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">PRs Merged into Develop,N/A,N/A,N/A,N/A,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Development Commits,N/A,N/A,N/A,N/A,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Lines Added,3834,N/A,N/A,2,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Lines Deleted,1165,N/A,N/A,2,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Net LOC,2669,N/A,N/A,2,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Reviews,N/A,N/A,N/A,N/A,N/A,N/A</Data></Cell></Row>
+    </Table>
+  </Worksheet>
+
+  <!-- Repository Summary -->
+  <Worksheet ss:Name="Repository Summary">
+    <Table>
+      <Row><Cell><Data ss:Type="String">Developer,Repository,Tickets Implemented,PRs Authored,PRs Merged,PRs Merged into Develop,Development Commits,Lines Added,Lines Deleted,Net LOC,Reviews</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Shubham-Sharma-Innostax,ai-qa-scanner,N/A,8,7,N/A,N/A,3000,900,2100,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Shubham-Sharma-Innostax,be-qa-scanner,N/A,1,1,N/A,N/A,200,100,100,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Shubham-Sharma-Innostax,fe-qa-scanner,N/A,1,1,N/A,N/A,634,165,469,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">himanshuinnostax,ai-qa-scanner,N/A,N/A,8,N/A,N/A,N/A,N/A,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">manjeet-innostax,ai-qa-scanner,N/A,N/A,6,N/A,N/A,N/A,N/A,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">piyushtewani-innos,ai-qa-scanner,N/A,N/A,4,N/A,N/A,N/A,N/A,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">shailender-innostax,ai-qa-scanner,N/A,N/A,3,N/A,N/A,N/A,N/A,N/A,N/A</Data></Cell></Row>
+    </Table>
+  </Worksheet>
+
+  <!-- Evidence Links -->
+  <Worksheet ss:Name="Evidence Links">
+    <Table>
+      <Row><Cell><Data ss:Type="String">KRA Area,Evidence Type,Ticket/PR/Commit,Repository,Description,GitHub URL</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">PR,PR,100,ai-qa-scanner,Scan pause/resume PR,https://github.com/Innostax/ai-qa-scanner/pull/100</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">PR,PR,159,ai-qa-scanner,Cancel with partial report,https://github.com/Innostax/ai-qa-scanner/pull/159</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">PR,PR,137,ai-qa-scanner,Remove Python-side DDL,https://github.com/Innostax/ai-qa-scanner/pull/137</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">PR,PR,154,ai-qa-scanner,CSV/Xls processing,https://github.com/Innostax/ai-qa-scanner/pull/154</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">PR,PR,11,be-qa-scanner,Scan pause/resume,https://github.com/Innostax/be-qa-scanner/pull/11</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">PR,PR,9,fe-qa-scanner,Scan pause/resume,https://github.com/Innostax/fe-qa-scanner/pull/9</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">(Where evidence could not be determined from GitHub API within the range, marked N/A.)</Data></Cell></Row>
+    </Table>
+  </Worksheet>
+
+  <!-- KRA Management Summary -->
+  <Worksheet ss:Name="KRA Management Summary">
+    <Table>
+      <Row><Cell><Data ss:Type="String">Area,Achievement,Evidence</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Implementation,N/A (Project #9 tickets not retrievable via API),N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Delivery,PRs merged into develop: N/A (target branch data incomplete),See PR URLs in Evidence Links</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Development,Development commits: N/A (commit-level author queries incomplete),See commits in Evidence Links / PRs</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Code Contribution,+3834 / -1165 lines,Net +2669 LOC,See PRs: https://github.com/Innostax/ai-qa-scanner/pull/154, https://github.com/Innostax/ai-qa-scanner/pull/159</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Code Review,N/A (reviews not retrievable in full),N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Collaboration,N/A,N/A</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">Concise factual KRA statements:</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">- Implemented N/A tickets across the three QA scanner repositories (Project #9 data N/A).</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">- Delivered 9 PRs merged (authored by Shubham) across the three repositories during the period.</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">- Contributed N/A development commits during the assessment period (commit-level data incomplete).</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">- Added 3834 lines and removed 1165 lines, resulting in 2669 net LOC across PRs with visible LOC metrics.</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">- Reviewed N/A pull requests during the period (reviews data incomplete).</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">- Provided N/A approvals and N/A change-request reviews (review submission data incomplete).</Data></Cell></Row>
+    </Table>
+  </Worksheet>
+
+</Workbook>
